@@ -1,5 +1,3 @@
-# Secure Code
-
 ### How to generate Secure Code ?
 
 Secure Code are Timebased OTP's that are generated using a source key. Here is the format for it.
