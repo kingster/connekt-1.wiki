@@ -9,7 +9,7 @@ String sourceKey = "AppName".toLowerCase() + ":" + "YourApi-Key" + ":" + "device
 Now you can generate the secure tokens using standard TOTP Generators. Here is the sample implementation using [Aerogear-OTP](https://github.com/aerogear/aerogear-otp-java)
 
 ```java
-Totp totp = new Totp(Base32.encode(sourceKey));
+Totp totp = new Totp(Base32.encode(sourceKey),new Clock(60));
 String secureCode = totp.now();
 ```
 
