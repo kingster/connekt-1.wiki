@@ -3,4 +3,4 @@
 	- [Stencil](./Stencil)
 	- [Authorization](./Authorization)
 	- [Secure Code](./Secure-Code)
-- [Tests](./)
+- [Tests](./Tests)
