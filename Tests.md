@@ -19,8 +19,10 @@ Install pip if already not installed. sudo easy_install pip
 
 Clone the framework from [here](https://github.com/Flipkart/banta)
 
-To run any tests, the command is python main.py -t Testfolder_name -g testgroup -n number_of_parallel_processess
+To run any tests, the command is 
+> python main.py -t Testfolder_name -g testgroup -n number_of_parallel_processess
 
-for example to execute tests in the folder connekt in customer_engagement which are marked by group "TEST" and run with 10 parallel processes then run the command python **main.py -t connekt -g test -n 10**
+for example to execute tests in the folder connekt in customer_engagement which are marked by group "TEST" and run with 10 parallel processes then run the command 
+> python **main.py -t connekt -g test -n 10**
 
 #### Running _unit_ tests :
