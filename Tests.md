@@ -2,7 +2,7 @@
 
 ##### Introduction
 
-Banta is testing automation framework written in python utilising the functionalities provided by a python library called pytest similar to testng. The framework has the following features:
+Banta is testing framework written in python utilising the functionalities provided by a python library called pytest similar to testng. The framework has the following features:
 
  * It can run tests parallelly
  * Generates allure reports
