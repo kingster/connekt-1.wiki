@@ -5,7 +5,7 @@
 Banta is testing framework written in python utilizing the functionalities provided by a python library called [pytest](http://pytest.org/latest/index.html) similar to testing. The framework has the following features:
 
  - parallel test runs
- - enerate allure reports
+ - generate allure reports
  - log jira for failed tests
  - send out status notification emails
 
