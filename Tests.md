@@ -31,7 +31,7 @@ Install pip if already not installed. sudo easy_install pip
 
 	for example to execute tests in the folder `/customer_engagement/connekt` which are marked by group "TEST" with a parallelism factor (of say 10), run:
 	```python
-	python **main.py -t connekt -g test -n 10**
+	python main.py -t connekt -g test -n 10
 	```
 
 #### Running _unit_ tests :
