@@ -29,7 +29,7 @@ Install pip if already not installed. sudo easy_install pip
 	python main.py -t Testfolder_name -g testgroup -n number_of_parallel_processess
 	```
 
-	for example to execute tests in the folder `/customer_engagement/connekt` which are marked by group "API" (includes all tests) with a parallelism factor (of say 10), run:
+	for example to execute tests in the folder `/customer_engagement/connekt` which are marked by group "API" (includes all tests) with a parallelism factor (of say 10) on `stage` (aka sandbox) env, run:
 	```python
 	python main.py -t connekt -g api -n 10
 	```
