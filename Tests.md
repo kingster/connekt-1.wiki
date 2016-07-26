@@ -31,7 +31,7 @@ Install pip if already not installed. sudo easy_install pip
 
 	for example to execute tests in the folder `/customer_engagement/connekt` which are marked by group "API" (includes all tests) with a parallelism factor (of say 10) on `stage` (aka sandbox) env, run:
 	```python
-	python main.py -t connekt -g api -n 10
+	python main.py -t connekt -g api -n 10 -e stage
 	```
 
 #### Running _unit_ tests :
