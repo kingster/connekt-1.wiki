@@ -1,5 +1,4 @@
 <br>
-### Callbacks
 Connekt Firefly allows creating / managing subscriptions. A subscription basically represents the data, type of the events and the endpoint at which you want the information to be delivered.
 #### Event Lifecycle
 ##### Generation
