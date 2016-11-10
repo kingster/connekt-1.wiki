@@ -10,4 +10,4 @@ A groovy class definition which will filter out the events for you based on the 
 ###### Transformation
 A groovy class definition which shall transform the header, payload of the received event before delivering to sink endpoint.
 <br>
-![architecture diagram](./connekt.callback.relay.png)
+![architecture diagram](./img/connekt.callback.relay.png)
