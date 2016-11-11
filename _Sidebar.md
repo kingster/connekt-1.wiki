@@ -2,7 +2,6 @@
 - [TechStack](./TechStack)
 - [KeyFeatures](./KeyFeatures)
 - [Architecture](./Architecture)
-	- [HLD](./HLD)
 	- [Authorization](./Authorization)
 	- [Callbacks](./Callbacks)
 	- [Dispatcher](./Dispatcher)
