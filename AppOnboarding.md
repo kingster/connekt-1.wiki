@@ -5,15 +5,18 @@ As a prerequisite to sending push notifications, connekt requires onboarding the
 
 ######android
 
-	curl -X POST -H "x-api-key: connekt-api-key"  "http://host/v1/keychain/AwesomeApp/android" -F appId=google-app-id -F "appKey=secret-gcm-api-key"
+	curl -X POST -H "x-api-key: connekt-api-key"  "http://host/v1/keychain/AwesomeApp/android" \
+	-F appId=google-app-id -F "appKey=secret-gcm-api-key"
 
 ######wns
 
-	curl -X POST -H "x-api-key: connekt-api-key" "http://host/v1/keychain/AwesomeApp/ios" -F "password=certificate-password" -F "file=@/path/to/apns/certificate/apns_cert_awesome-app.p12"
+	curl -X POST -H "x-api-key: connekt-api-key" "http://host/v1/keychain/AwesomeApp/ios" \
+	-F "password=certificate-password" -F "file=@/path/to/apns/certificate/apns_cert_awesome-app.p12"
 
 ######ios
 
-	curl -X POST -H "x-api-key: connekt-api-key" "http://host/v1/keychain/AwesomeApp/windows" -F "clientId=ms-app://my-awesome-app-wns-client-id" -F "secret=wns-secret-key"
+	curl -X POST -H "x-api-key: connekt-api-key" "http://host/v1/keychain/AwesomeApp/windows" \
+	-F "clientId=ms-app://my-awesome-app-wns-client-id" -F "secret=wns-secret-key"
 
 
 #####Create app os stencil
@@ -52,7 +55,8 @@ An app stencil should be registered that helps transform connekt interpreted not
 	}'
 
 
-	curl -X POST --header "Content-Type: application/json" --header "Accept: application/json" --header "x-api-key: secret-api-key" -d "$stencilCreateRequest" "http://host/v1/stencils/"
+	curl -X POST --header "Content-Type: application/json" --header "Accept: application/json" \
+	--header "x-api-key: secret-api-key" -d "$stencilCreateRequest" "http://host/v1/stencils/"
 
 
 #####Create a device registration
