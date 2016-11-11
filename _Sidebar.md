@@ -4,8 +4,6 @@
 - [Architecture](./Architecture)
 	- [HLD](./HLD)
 	- [Authorization](./Authorization)
-	- [Stencil](./Stencil)
-	- [Pull](./Pull)
 	- [Callbacks](./Callbacks)
 	- [Real-time reporting](./Reporting)
 	- [Dispatcher](./Dispatcher)
