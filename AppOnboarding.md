@@ -8,12 +8,12 @@ As a prerequisite to sending push notifications, connekt requires onboarding the
 	curl -X POST -H "x-api-key: connekt-api-key"  "http://host/v1/keychain/AwesomeApp/android" \
 	-F appId=google-app-id -F "appKey=secret-gcm-api-key"
 
-######wns
+######ios
 
 	curl -X POST -H "x-api-key: connekt-api-key" "http://host/v1/keychain/AwesomeApp/ios" \
 	-F "password=certificate-password" -F "file=@/path/to/apns/certificate/apns_cert_awesome-app.p12"
 
-######ios
+######wns
 
 	curl -X POST -H "x-api-key: connekt-api-key" "http://host/v1/keychain/AwesomeApp/windows" \
 	-F "clientId=ms-app://my-awesome-app-wns-client-id" -F "secret=wns-secret-key"
