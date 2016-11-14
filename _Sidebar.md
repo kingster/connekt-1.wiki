@@ -11,7 +11,7 @@
 	- [Secure Code](./Secure-Code)
 - [Run](./Run)
 - [Getting Started](./GettingStarted)
-	- [Client Provisioning](./ClientProvisioning)
+	- [Client Provisioning](./Client-Provisioning)
 	- [App Onboarding](./AppOnboarding)
 	- [Send Notification](./SendNotification)
 - [Tests](./Tests)
