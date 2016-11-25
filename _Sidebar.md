@@ -1,6 +1,6 @@
 - [Home](./)
-- [TechStack](./TechStack)
-- [KeyFeatures](./KeyFeatures)
+- [Tech Stack](./TechStack)
+- [Key Features](./KeyFeatures)
 - [Architecture](./Architecture)
 	- [Authorization](./Authorization)
 	- [Callbacks](./Callbacks)
