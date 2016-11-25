@@ -1,5 +1,3 @@
-## Receptors
-
 ### Registration
 ```
 Request(HTTP) -> Authentication/Authorisation (MySQL) -> Hbase
