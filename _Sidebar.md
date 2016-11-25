@@ -9,6 +9,7 @@
 	- [Stencils](./Stencils)
 	- [Scheduling](./Scheduling)
 	- [Secure Code](./Secure-Code)
+- [DataFlow Sequence](./Dataflow-Sequence)
 - [Run](./Run)
 - [Getting Started](./GettingStarted)
 	- [Client Provisioning](./Client-Provisioning)
