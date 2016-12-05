@@ -11,7 +11,7 @@
 	- [Callbacks](./Callbacks)
 - [DataFlow Sequence](./Dataflow-Sequence)
 - [Run](./Run)
-- [Getting Started](./GettingStarted)
+- [Getting Started](./Getting-Started)
 	- [Client Provisioning](./Client-Provisioning)
 	- [App Onboarding](./AppOnboarding)
 	- [Send Notification](./SendNotification)
