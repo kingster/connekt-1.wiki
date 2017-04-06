@@ -1,4 +1,3 @@
-<br>
 Connekt Firefly allows creating / managing subscriptions. A subscription basically represents the data, type of the events and the endpoint at which you want the information to be delivered.
 #### Event Lifecycle
 ##### Generation
@@ -10,4 +9,4 @@ A groovy class definition which will filter out the events for you based on the 
 ###### Transformation
 A groovy class definition which shall transform the header, payload of the received event before delivering to sink endpoint.
 <br>
-![architecture diagram](./img/connekt.callback.relay.png)
+![architecture diagram](https://puu.sh/vb26q/8f3ddb92cf.png)
