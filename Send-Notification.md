@@ -1,4 +1,4 @@
-#####Send push notification
+##### Send push notification
 
 Trigger sending a push notification to the user device using Connekt.
 
